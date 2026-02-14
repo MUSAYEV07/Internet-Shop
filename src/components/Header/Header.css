@@ -237,3 +237,17 @@
     font-size: 22px;
   }
 }
+
+/* ACTIVE LINK (NavLink) */
+.menu a.active {
+  font-weight: 600;
+}
+
+.menu a.active::after {
+  width: 100%;
+}
+
+/* DARK MODE ACTIVE */
+.dark .menu a.active::after {
+  background: #fff;
+}

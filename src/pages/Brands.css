@@ -1,0 +1,56 @@
+/* BRANDS SECTION */
+.brands {
+  background: #000;
+  padding: 40px 0;
+}
+
+.brands-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* BRAND ITEM */
+.brands-container div {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* BRAND IMAGE */
+.brands-container img {
+  max-height: 40px;
+  filter: brightness(0) invert(1); /* oq logo */
+  opacity: 0.7;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.brands-container img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .brands-container {
+    gap: 25px;
+  }
+
+  .brands-container img {
+    max-height: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brands-container {
+    justify-content: center;
+  }
+
+  .brands-container div {
+    flex: 0 0 40%;
+  }
+}

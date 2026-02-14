@@ -1,0 +1,99 @@
+/* Card asosiy bo'lim */
+#card {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+/* Card container */
+.card-container {
+  display: flex;
+  flex-direction: column; /* ustma-ust elementlar */
+  align-items: center;    /* x o‘qi bo‘yicha markaz */
+  width: 100%;            /* container to‘liq kenglikda bo‘lsin */
+}
+
+.card-title{ 
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: center;
+    font-size: 34px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* Kartalar grid */
+.cards-card {
+  display: grid; /* block → grid qilib o‘zgartirildi */
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Har bir individual karta */
+.card-item {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Hover effekti */
+.card-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Rasm */
+.card-image {
+  background-color: #f2f2f2;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Tavsif */
+.card-desc {
+  font-size: 14px;
+  color: #555;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+/* Narxlar qatori */
+.card-price {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+}
+
+/* Eski narx */
+.card-price .old-price {
+  color: #999;
+  text-decoration: line-through;
+}
+
+/* Yangi narx */
+.card-price .new-price {
+  font-weight: bold;
+  color: #222;
+}
+
+/* Chegirma */
+.card-price .discount {
+  background-color: rgb(244, 174, 174);
+  color: #e53935;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-weight: bold;
+}
