@@ -1,0 +1,94 @@
+.slider-container {
+  width: 90%;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.slide {
+  background: #f9f9f9;
+  border-radius: 10px;
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.slide:hover {
+  transform: translateY(-5px);
+}
+
+.slide img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.slide h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.slide p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.prices {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.prices span {
+  font-weight: bold;
+}
+
+.prices .new {
+  color: green;
+}
+
+.prices .discount {
+  background-color: #f99;
+  padding: 2px 6px;
+  border-radius: 5px;
+  color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .slide img {
+    width: 130px;
+    height: 130px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slide img {
+    width: 120px;
+    height: 120px;
+  }
+  .slide h3 {
+    font-size: 16px;
+  }
+  .slide p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slide img {
+    width: 100px;
+    height: 100px;
+  }
+  .slide h3 {
+    font-size: 14px;
+  }
+  .slide p {
+    font-size: 12px;
+  }
+}
