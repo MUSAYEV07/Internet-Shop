@@ -79,21 +79,23 @@ function Include() {
   ];
 
   return (
-    <div className="slider-container">
-      <Slider {...settings}>
-        {slides.map((slide, index) => (
-          <div className="slide" key={index}>
-            <img src={slide.img} alt={slide.title} />
-            <h3>{slide.title}</h3>
-            <p>{slide.desc}</p>
-            <div className="prices">
-              <span>{slide.oldPrice}</span>
-              <span className="new">{slide.newPrice}</span>
-              <span className="discount">{slide.discount}</span>
+    <div className="container">
+      <div className="slider-container">
+        <Slider {...settings}>
+          {slides.map((slide, index) => (
+            <div className="slide" key={index}>
+              <img src={slide.img} alt={slide.title} />
+              <h3>{slide.title}</h3>
+              <p>{slide.desc}</p>
+              <div className="prices">
+                <span>{slide.oldPrice}</span>
+                <span className="new">{slide.newPrice}</span>
+                <span className="discount">{slide.discount}</span>
+              </div>
             </div>
-          </div>
-        ))}
-      </Slider>
+          ))}
+        </Slider>
+      </div>
     </div>
   );
 }

@@ -1,7 +1,9 @@
 import React from "react";
 import "./Card.css";
 import sumka from './images/sumka.webp'
-
+import krs from './images/krasovka.jpeg'
+import watch from './images/soat.jpeg'
+import kurtka from './images/kurtka.jpeg'
 function Cards() {
   return (
     <section id="card">
@@ -13,7 +15,7 @@ function Cards() {
           <div className="card-item">
             <div className="card-image">
               <img 
-                src={sumka}
+                src={kurtka}
                 alt="Leather Jacket" 
               />
             </div>
@@ -29,7 +31,7 @@ function Cards() {
           <div className="card-item">
             <div className="card-image">
               <img 
-                src={sumka}
+                src={krs}
                 alt="Sneakers" 
               />
             </div>
@@ -45,7 +47,7 @@ function Cards() {
           <div className="card-item">
             <div className="card-image">
               <img 
-                src={sumka}
+                src={watch}
                 alt="Watch" 
               />
             </div>
