@@ -1,0 +1,92 @@
+
+
+/* section */
+.style-section {
+  padding: 80px 0;
+}
+
+/* asosiy blok */
+.style-container {
+  background: #f4f4f4;
+  border-radius: 24px;
+  padding: 60px 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* sarlavha */
+.style-title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* kartalar */
+.style-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* karta */
+.style-card {
+  border-radius: 15px;
+  position: relative;       /* ota element kengligini oladi */
+  width: 400px;     /* desktop maksimal kenglik */
+  height: 200px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+/* rasm (Tailwind'dagi kodga mos) */
+.style-img {
+  position: absolute;
+  right: -40px;          /* desktopga mos pozitsiya */
+  bottom: 0;
+  width: 300px;           /* mobil uchun kichikroq rasm */
+  object-fit: cover;
+}
+
+/* sm breakpoint (640px+) */
+@media (min-width: 640px) {
+  .style-card {
+    height: 400px;
+  }
+
+  .style-img {
+    width: 400px;
+    margin-left: 20px;
+  }
+}
+
+/* lg breakpoint (1024px+) — katta ekran uchun */
+@media (min-width: 1024px) {
+  .style-card {
+    height: 250px;
+  }
+
+  .style-img {
+    width: 300px;
+  }
+}
+
+.style-card-title {
+    margin: 29px;
+    font-size: 29px;
+}
+
+.formal{
+  border-radius: 15px;
+  position: relative;       /* ota element kengligini oladi */
+  width: 500px;     /* desktop maksimal kenglik */
+  height: 200px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .formal{
+    height: 250px;
+  }
+}
